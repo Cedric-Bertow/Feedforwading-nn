@@ -1,7 +1,8 @@
 # Feedforward neural network
 
 ## MNIST database 
-The MNIST database is a well known set of 60.000 handwritten numbers as training data and another 10.000 testing data. The numbers in the dataset looks something like this: 
+The MNIST database is a well known set of 60.000 handwritten numbers as training data and another 10.000 testing data. Each Image is 28x28 pixels sized. 
+The numbers in the dataset looks something like this: 
 
 ![alt text](images/MNIST_dataset.png)
 
