@@ -7,7 +7,7 @@ The numbers in the dataset looks something like this:
 
 ![alt text](images/MNIST_dataset.png)
 
-A Feedforward neural network purpose is to learn the pattern of the given train data and try to recognize the learned patterns when seeing the test data.
+A Feedforward neural network purpose is to learn the pattern of the given trained data and try to recognize the learned patterns when seeing the test data.
 
 ## Converting pictures to input
 To convert the 28x28 pixel sized MNIST images, i have reshaped each into a 784-dimensional vector and convert pixel values from uint8 to float32 for numerical stability.
